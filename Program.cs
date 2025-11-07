@@ -8,9 +8,19 @@ namespace Calculos
 {
     internal class Program
     {
+        /// <summary>
+        /// Tipo de conversão de temperatura a utilizar.
+        /// </summary>
+        /// <param name="conversao">A conversao a efetuar</param>
+        /// <param name="temperatura">A temperatura a converter</param>
+        /// <returns>Resultado da conversao</returns>
         static void Main(string[] args)
         {
             Console.WriteLine("Aplicação Cálculos");
+
+            Console.WriteLine($"4 + 2 = {Aritmetica.Somar(4, 2)}");
+            Console.WriteLine($"4 - 2 = {Aritmetica.Subtrair(4, 2)}");
+
 
             Console.ReadKey();
         }
