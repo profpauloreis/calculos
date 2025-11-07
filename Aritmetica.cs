@@ -44,7 +44,19 @@ namespace Calculos
             return a - b;
         }
 
-        
+        public static int Multiplicar(int a, int b)
+        {
+            return a * b;
+        }
+
+        public static double Dividir(int a, int b)
+        {
+            if (b == 0)
+            {
+                throw new DivideByZeroException("Divisão por zero não é permitida.");
+            }
+            return (double)a / b;
+        }
 
     }
 }
