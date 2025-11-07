@@ -9,7 +9,7 @@ namespace Calculos
     /// <summary>
     /// Classe para operações aritméticas.
     /// </summary>
-    internal class Aritmetica
+    internal static class Aritmetica
     {
         /// <summary>
         /// Tipo de conversão de temperatura.
@@ -28,7 +28,7 @@ namespace Calculos
         /// <param name="a"></param>
         /// <param name="b"></param>
         /// <returns>Retorna a soma de dois numeros</returns>
-        public int Somar(int a, int b)
+        public static int Somar(int a, int b)
         {
             return a + b;
         }
@@ -39,12 +39,12 @@ namespace Calculos
         /// <param name="a">a</param>
         /// <param name="b">b</param>
         /// <returns>Retorna a subtração de dois numeros</returns>
-        public int Subtrair(int a, int b)
+        public static int Subtrair(int a, int b)
         {
             return a - b;
         }
 
-        public double ConverterTemperatura(double valor, ConversaoTemperatura tipoConversao)
+        public static double ConverterTemperatura(double valor, ConversaoTemperatura tipoConversao)
         {
             switch (tipoConversao)
             {
